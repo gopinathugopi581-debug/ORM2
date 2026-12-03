@@ -55,7 +55,8 @@ from .models import vehicle_DB,vehicle_DBAdmin
 ## OUTPUT:
 Name:Gopinath n
 Ref no:26007691
-![Uploading image.png…]()
+<img width="1087" height="575" alt="image" src="https://github.com/user-attachments/assets/68e3c15b-e26b-437f-8a09-3f30c6cb16b1" />
+
 
 
 
